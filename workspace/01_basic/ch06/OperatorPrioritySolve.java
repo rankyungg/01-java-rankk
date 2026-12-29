@@ -17,7 +17,7 @@ public class OperatorPrioritySolve {
         int age = 25;
         boolean hasTicket = true;
         // [문제 3] 나이가 19세 이상이면서 티켓을 가지고 있는지(AND) 판별하여 출력하세요.
-        boolean canEnter = (age >= 19) && (hasTicket = true)? true : false; // 이 부분을 수정하세요.
+        boolean canEnter = (age >= 19) && (hasTicket = true)? true : false; // hasTicket이라고만 해도 됨.
         System.out.println("입장 가능 여부: " + canEnter); // true
     }
 }
