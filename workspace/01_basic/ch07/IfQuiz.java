@@ -10,20 +10,10 @@ package ch07;
 // - 그 외의 점수 (음수이거나 100점을 초과하는 경우): "올바르지 않은 점수입니다." 출력
 
 public class IfQuiz {
-    public static void main(String[] args) {
+    public static void main(String[] args){
         int score = 89;
-        if(score >= 90 && score <= 100){
-            System.out.println("A");
-        }else if(score >= 80 && score <= 89){
-            System.out.println("B");
-        }else if(score >= 70 && score <= 79){
-            System.out.println("C");
-        }else if(score >= 60 && score <= 69){
-            System.out.println("D");
-        }else if(score >= 0 && score <= 59) {
-            System.out.println("F");
-        }else{
-            System.out.println("올바르지 않은 점수입니다.");
-        }
+
+        // 이곳에 코드를 작성하세요.
+
     }
 }
