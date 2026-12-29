@@ -12,7 +12,7 @@ package ch07;
 public class IfQuiz {
     public static void main(String[] args) {
         int score = 89;
-        if(90<= score && score >=100){
+        if(score >= 90 && score <= 100){
             System.out.println("A");
         }else if(score >= 80 && score <= 89){
             System.out.println("B");
@@ -26,5 +26,4 @@ public class IfQuiz {
             System.out.println("올바르지 않은 점수입니다.");
         }
     }
-
 }
