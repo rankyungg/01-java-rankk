@@ -18,7 +18,6 @@ public class OperatorSolve {
         System.out.println("\n=== [문제 2] 삼항 연산자와 비교 연산자 ===");
         String 짝수 = "짝수";
         int number = 15;
-
         // [문제 2] 변수 number가 '짝수'인지 '홀수'인지 판별하여 결과를 문자열로 반환하고 출력하세요.
         // 힌트: 2로 나눈 나머지가 0이면 '짝수', 아니면 '홀수'입니다. 삼항 연산자(조건식 ? 참 : 거짓)를 사용하세요.
         String evenOrOdd = (number%2==0) ? "짝수" : "홀수"; // 이 부분을 수정하세요.
@@ -26,7 +25,6 @@ public class OperatorSolve {
 
         System.out.println("\n=== [문제 3] 논리 연산자를 활용한 윤년 판별 ===");
         int year = 2028;
-
         // [문제 3] 변수 year에 담긴 연도가 '윤년'인지 판별하여 true 또는 false를 반환하고 출력하세요.
         // 윤년의 조건:
         // 1) 연도가 4로 나누어 떨어지면서, 100으로 나누어 떨어지지 않아야 함.
